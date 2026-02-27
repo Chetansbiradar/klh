@@ -1,0 +1,24 @@
+# --- Root/IDE ---
+.idea/
+.vscode/
+.DS_Store
+
+# --- Backend (Spring/Java) ---
+backend/target/
+backend/*.jar
+backend/.mvn/
+
+# --- Frontend (Next.js/Node) ---
+frontend-web/node_modules/
+frontend-web/.next/
+frontend-web/out/
+frontend-web/.env.local
+
+# --- Mobile (Android) ---
+mobile-android/.gradle/
+mobile-android/build/
+mobile-android/local.properties
+mobile-android/*.apk
+
+# --- Infrastructure ---
+infrastructure/.terraform/
